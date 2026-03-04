@@ -1,0 +1,26 @@
+[
+    {
+        "id_herramienta": 1,
+        "nombre herramienta": "Martillo",
+        "categoria": "JARDINERIA",
+        "cantidad": 5,
+        "estado": "activa",
+        "valor": 3999
+    },
+    {
+        "id_herramienta": 2,
+        "nombre herramienta": "pala",
+        "categoria": "JARDINERIA",
+        "cantidad": 1,
+        "estado": "activa",
+        "valor": 30000
+    },
+    {
+        "id_herramienta": 3,
+        "nombre herramienta": "alicate",
+        "categoria": "CONSTRUCCION",
+        "cantidad": 6,
+        "estado": "activa",
+        "valor": 12000
+    }
+]

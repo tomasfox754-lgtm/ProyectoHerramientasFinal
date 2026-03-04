@@ -1,0 +1,68 @@
+[
+    {
+        "id_prestamos": 1,
+        "id_usuario": 0,
+        "nombre_usuario": "tomas  (Residente)",
+        "id_herramienta": 2,
+        "nombre_herramienta": "pala",
+        "cantidad_solicitada": 2,
+        "fecha_solicitud": "2026-02-20 02:14:14",
+        "fecha_estimada": "2026-02-25",
+        "estado": "activo",
+        "motivo": "aseo",
+        "observaciones": "cuidado",
+        "fecha_inicio": "2026-02-20"
+    },
+    {
+        "id_prestamos": 1,
+        "id_usuario": 0,
+        "nombre_usuario": "tomas  (Residente)",
+        "id_herramienta": 3,
+        "nombre_herramienta": "alicate",
+        "cantidad_solicitada": 4,
+        "fecha_solicitud": "2026-02-20 02:39:15",
+        "fecha_estimada": "2026-02-25",
+        "estado": "pendiente",
+        "motivo": "casa",
+        "observaciones": ""
+    },
+    {
+        "id_prestamos": 1,
+        "id_usuario": 0,
+        "nombre_usuario": "TOmas   (Residente)",
+        "id_herramienta": 3,
+        "nombre_herramienta": "alicate",
+        "cantidad_solicitada": 4,
+        "fecha_solicitud": "2026-02-25 10:35:25",
+        "fecha_estimada": "2026-03-01",
+        "estado": "pendiente",
+        "motivo": ".",
+        "observaciones": ""
+    },
+    {
+        "id_prestamos": 1,
+        "id_usuario": 0,
+        "nombre_usuario": "Tomas  (Residente)",
+        "id_herramienta": 2,
+        "nombre_herramienta": "pala",
+        "cantidad_solicitada": 1,
+        "fecha_solicitud": "2026-02-25 10:37:00",
+        "fecha_estimada": "2026-03-02",
+        "estado": "pendiente",
+        "motivo": ".",
+        "observaciones": ""
+    },
+    {
+        "id_prestamos": 1,
+        "id_usuario": 0,
+        "nombre_usuario": "Tomas  (Residente)",
+        "id_herramienta": 2,
+        "nombre_herramienta": "pala",
+        "cantidad_solicitada": 1,
+        "fecha_solicitud": "2026-02-25 10:43:53",
+        "fecha_estimada": "2026-02-27",
+        "estado": "pendiente",
+        "motivo": ".",
+        "observaciones": ""
+    }
+]

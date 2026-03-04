@@ -1,0 +1,84 @@
+[
+    {
+        "id": 1,
+        "fecha": "2026-02-25",
+        "descripcion": "Se digito una cantidad no disponible",
+        "accion": "solicito prestamo"
+    },
+    {
+        "id": 2,
+        "fecha": "2026-02-25",
+        "descripcion": "Se digito una cantidad no disponible",
+        "accion": "solicito prestamo"
+    },
+    {
+        "id": 3,
+        "fecha": "2026-02-25",
+        "descripcion": "Se digito una cantidad no disponible",
+        "accion": "solicito prestamo",
+        "nombre": "nombres"
+    },
+    {
+        "id": 4,
+        "fecha": "2026-02-25",
+        "descripcion": "Se digito una herramienta inexistente",
+        "accion": "solicito prestamo",
+        "nombre": "nombres"
+    },
+    {
+        "id": 5,
+        "fecha": "2026-02-25",
+        "descripcion": "Se digito una herramienta inexistente",
+        "accion": "solicito prestamo",
+        "nombre": "nombres"
+    },
+    {
+        "id": 6,
+        "fecha": "2026-02-25",
+        "descripcion": "Se digito una herramienta inexistente",
+        "accion": "solicito prestamo",
+        "nombre": "nombres"
+    },
+    {
+        "id": 7,
+        "fecha": "2026-02-25",
+        "descripcion": "Se digito una herramienta inexistente",
+        "accion": "solicito prestamo",
+        "nombre": "nombres"
+    },
+    {
+        "id": 8,
+        "fecha": "2026-02-25",
+        "descripcion": "Se digito una herramienta inexistente",
+        "accion": "solicito prestamo",
+        "nombre": "nombres"
+    },
+    {
+        "id": 9,
+        "fecha": "2026-02-25",
+        "descripcion": "Se digito una herramienta inexistente",
+        "accion": "solicito prestamo",
+        "nombre": "nombres"
+    },
+    {
+        "id": 10,
+        "fecha": "2026-02-25",
+        "descripcion": "Se digito una herramienta inexistente",
+        "accion": "solicito prestamo",
+        "nombre": "nombres"
+    },
+    {
+        "id": 11,
+        "fecha": "2026-02-25",
+        "descripcion": "Se digito una herramienta inexistente",
+        "accion": "solicito prestamo",
+        "nombre": "nombres"
+    },
+    {
+        "id": 12,
+        "fecha": "2026-02-25",
+        "descripcion": "Se digito una herramienta inexistente",
+        "accion": "solicito prestamo",
+        "nombre": "nombres"
+    }
+]
